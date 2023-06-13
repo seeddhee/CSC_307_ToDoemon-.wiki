@@ -14,7 +14,7 @@ _Date Last Updated: 06/12/23_
 
 ### [Sequence Diagram:](https://lucid.app/lucidchart/576641b3-4841-43eb-a268-6e3a9e89d973/edit?viewport_loc=-936%2C-696%2C3573%2C1714%2C0_0&invitationId=inv_4a426223-d576-4a9a-95f1-e7081fcbff75)
 
-![Taskemon_Sequence](https://github.com/seeddhee/CSC_307_ToDoemon-/assets/86095301/4eb80a96-11d1-47d3-8c5e-00e20e50ff70)
+![Taskemon_Sequence](https://github.com/seeddhee/CSC_307_ToDoemon-/assets/86095301/5889ace6-d798-4223-adcb-775fa165bdd0)
 
-_Date Last Updated: 06/12/23_
+_Date Last Updated: 06/13/23_
 
