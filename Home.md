@@ -6,7 +6,7 @@
 
 Date Last Updated: 06/03/23
 
-### Database Model:
+### [Database Model:](https://drive.google.com/file/d/1JDpO4xssi5IZ-9lzEhH3jeKOuqW1XJ4-/view?usp=sharing)
 
 ![TaskemonDB](https://github.com/seeddhee/CSC_307_ToDoemon-/assets/86095301/24265bb2-d876-41f9-97da-43e34608db26)
 
